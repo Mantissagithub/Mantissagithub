@@ -1,15 +1,9 @@
-<p align="center">
-  <img src="./haikyu_x_banner.png" alt="banner" width="100%" />
-</p>
+<img src="./assets/bike.jpg" alt="banner" align="right" width="48%" />
 
-<h1 align="center">Pradheep P</h1>
+### Pradheep P
 
-<p align="center">
-  cs undergrad | pondering over <b>reinforcement learning</b>
-</p>
+cs undergrad, pondering over <b>reinforcement learning</b>
 
-<p align="center">
-  <a href="https://www.pradheep.dev/blogs">blogs</a> 
-  <a href="https://www.pradheep.dev/summary">paper summaries</a> 
-  <a href="https://x.com/pradheepraop">x</a>
-</p>
+<a href="https://github.com/Mantissagithub/tiny-prl"><img src="./assets/tiny-prl.svg" alt="" height="20" /> <b>tiny-prl</b></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/Mantissagithub/jcat"><img src="./assets/jcat.svg" alt="" height="20" /> <b>jcat</b></a>
+
+<a href="https://www.pradheep.dev/blogs">blogs</a>&nbsp;&nbsp;&nbsp;<a href="https://www.pradheep.dev/summary">paper summaries</a>
