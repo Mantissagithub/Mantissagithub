@@ -1,6 +1,4 @@
-<img src="./assets/bike.jpg" alt="banner" align="right" width="48%" />
-
-### Pradheep P
+<h3><img src="./assets/bike.jpg" alt="banner" align="right" width="40%" />Pradheep P</h3>
 
 cs undergrad, pondering over <b>reinforcement learning</b>
 
